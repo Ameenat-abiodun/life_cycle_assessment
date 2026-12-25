@@ -23,6 +23,10 @@ editor: visual
 - avi
 - webm
 
+Data are stored in form of;
+- Spreadsheets
+- Flatfiles
+- Databases
 ### Audio
 - ogg
 - mp3
