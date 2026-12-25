@@ -1,5 +1,5 @@
 
-#Life Cycle Assessment
+##Life Cycle Assessment
 
 In this project, I will be tracking the entire life cycle of beef. This will include tracking emission
 of the following greenhouse gases. 
@@ -17,3 +17,5 @@ We will be tracking the following stages:
 - Transportation
 - Consumption
 - Waste
+
+This is by Debby, James and Beauty.
