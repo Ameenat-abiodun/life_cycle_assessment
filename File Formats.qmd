@@ -1,0 +1,29 @@
+---
+title: "File Format"
+author: "Ameenat Aderibigbe"
+format: typst
+editor: visual
+---
+
+## Parts of Files
+- File name
+- File extension
+
+## File extension 
+### Pictures
+- jpg
+- png
+- jpeg
+- gif
+- svg
+
+### Vidoes
+- mov
+- mp4
+- avi
+- webm
+
+### Audio
+- ogg
+- mp3
+- au
